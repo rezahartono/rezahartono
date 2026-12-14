@@ -6,7 +6,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="200" src="https://avatars.githubusercontent.com/u/68861327?v=4"  />
+<img data-importer="image" align="right" height="200" src="https://github.com/rezahartono/rezahartono/blob/main/foto-reza.png?raw=true"  />
 
 ###
 
@@ -15,7 +15,7 @@
 ###
 
 <div data-importer="profile-views" align="right">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&"  />
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=rezahartono"  />
 </div>
 
 ###
